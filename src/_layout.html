@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+  <meta name="claude:search" content="Website for the Petaluma Music Showcase, a spring battle of the bands across five Petaluma venues. Visitors see the shows, how the competition works, the venues, sponsorship levels and forms to apply, sponsor, volunteer or join the mailing list. Cream, brown and yolk-yellow print style with a few egg-carton touches.">
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://petalumamusicshowcase.com/{{path}}">
+<meta property="og:image" content="https://petalumamusicshowcase.com/assets/img/crowd-hearts.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&family=Oswald:wght@400;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><span>Petaluma Music Showcase</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="schedule.html" data-page="schedule">Schedule</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="play.html" data-page="play">Play</a>
+      <a href="bands.html" data-page="bands" data-feature="lineup">The Bands</a>
+      <a href="venues.html" data-page="venues">Venues</a>
+      <a href="sponsors.html" data-page="sponsors">Sponsors</a>
+      <a href="press.html" data-page="press" data-feature="press">Press</a>
+      <a href="updates.html" data-page="updates">Stay updated</a>
+      <a href="get-involved.html" data-page="involved">Get involved</a>
+    </nav>
+  </div>
+</header>
+<main id="main" data-page="{{page}}">
+{{body}}
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h4>Petaluma Music Showcase</h4>
+        <p>Presented by Rivetti Real Estate, Petaluma Community Media and the Petaluma Music Festival.</p>
+        <p><a href="mailto:info@petalumamusicshowcase.com">info@petalumamusicshowcase.com</a></p>
+        <div class="partners">
+          <a data-link="rivetti" href="#" target="_blank" rel="noopener"><img src="assets/logos/rivetti.png" alt="Rivetti Real Estate"></a>
+          <a data-link="pcm" href="#" target="_blank" rel="noopener"><img src="assets/logos/pcm.png" alt="Petaluma Community Media"></a>
+          <a href="https://petalumamusicfestival.org/" target="_blank" rel="noopener"><img src="assets/logos/pmf.png" alt="Petaluma Music Festival"></a>
+        </div>
+      </div>
+      <div>
+        <h4>Take part</h4>
+        <ul>
+          <li><a href="play.html">Play at the Showcase</a></li>
+          <li><a href="sponsors.html">Sponsor the Showcase</a></li>
+          <li><a href="get-involved.html">Volunteer or film a show</a></li>
+          <li><a href="updates.html">Join the mailing list</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow along</h4>
+        <ul>
+          <li><a data-social="instagram" href="#">Instagram</a></li>
+          <li><a data-social="facebook" href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
