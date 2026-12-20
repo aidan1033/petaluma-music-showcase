@@ -1,6 +1,6 @@
 window.PMS_CONFIG = {
   // Address of the Google Apps Script web app that receives every form.
-  formEndpoint: "",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbwYe-wywYJg8AveJVxyCJbNv_6aX3HUP5AmTujE6e0eet_gtfhxCDKabaWLS0ZA-EjD/exec",
   contactEmail: "info@petalumamusicshowcase.com",
   applicationsOpen: "2027-01-22T00:00:00-08:00",
   applicationsClose: "2027-02-12T23:59:00-08:00",
