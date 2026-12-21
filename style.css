@@ -123,10 +123,12 @@ section.yolk { background: var(--yolk) var(--noise); }
 .tier .tray { --c: 36px; width: auto; margin-bottom: 14px; padding: 10px; gap: 7px; border-radius: 16px; }
 .tier .tray.n1 { grid-template-columns: var(--c); }
 .tier .tray.n4 { grid-template-columns: repeat(2, var(--c)); }
-.tier .tray.n5, .tier .tray.n10 { grid-template-columns: repeat(5, var(--c)); }
+.tier .tray.n2 { grid-template-columns: repeat(2, var(--c)); }
+.tier .tray.n6, .tier .tray.n12 { grid-template-columns: repeat(6, var(--c)); }
+.tier .tray.n12 { --c: 30px; }
 .tier h3 { font-size: 1.15rem; margin-bottom: .2em; }
 .tier .left { font-family: var(--label); text-transform: uppercase; letter-spacing: .1em; font-size: .85rem; color: var(--stamp); }
-@media (max-width: 760px) { .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 34px; } }
+@media (max-width: 760px) { .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 34px; } .tier .tray.n6 { grid-template-columns: repeat(3, var(--c)); } .tier .tray.n12 { grid-template-columns: repeat(4, var(--c)); } }
 
 /* A carton of five */
 .carton { background: var(--pulp-deep) var(--noise); border: 3px solid var(--pulp-dark); border-radius: 24px; padding: 22px; display: grid; gap: 16px; }
@@ -552,7 +554,8 @@ section.ink .ticks li::before { background: var(--yolk); }
 .fan-vote h3 { font-family: var(--display); font-weight: 400; font-size: 1.5rem; margin: 0 0 .3em; }
 .fan-vote p { margin: 0; }
 .benefits td { vertical-align: top; }
-.benefits td:first-child { white-space: nowrap; }
+.benefits td:first-child { width: 9.5em; }
+@media (max-width: 600px) { .benefits thead { display: none; } .benefits tr, .benefits td { display: block; width: auto; } .benefits td:first-child { padding-bottom: 0; } }
 .benefits td p { margin: 0 0 .4em; font-weight: 700; }
 .benefits ul { margin: 0; padding-left: 1.2em; }
 .benefits li { margin: .2em 0; }

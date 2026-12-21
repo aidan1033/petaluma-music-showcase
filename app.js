@@ -199,7 +199,7 @@
     var cups = tier.querySelectorAll('.tray i'), taken = sponsors.filter(function (s) { return s.level === tier.dataset.level; });
     taken.forEach(function (s, n) { if (cups[n]) { cups[n].classList.add('taken'); cups[n].title = s.name; } });
     var left = tier.querySelector('.left'), free = Math.max(cups.length - taken.length, 0);
-    if (left) left.textContent = free ? free + ' available' : 'Sold out';
+    if (left && !tier.hasAttribute('data-open')) left.textContent = free ? free + ' available' : 'Sold out';
   });
   cards('sponsor-list', sponsors.filter(function (s) { return s.logo || s.name; }), function (s) {
     return '<a class="logo-card" ' + (s.url ? 'href="' + h(s.url) + '" target="_blank" rel="noopener"' : '') + '>' +
