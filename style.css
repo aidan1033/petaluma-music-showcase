@@ -97,7 +97,7 @@ section.yolk { background: var(--yolk) var(--noise); }
 .seal { width: 170px; height: 170px; position: absolute; animation: spin 40s linear infinite; }
 .seal text { font-family: var(--label); font-size: 13.4px; letter-spacing: 3.2px; text-transform: uppercase; fill: var(--ink); }
 @keyframes spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .seal { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .seal { animation: none; } .slide { transition: none !important; } }
 
 /* Home hero */
 .insert-hero { padding: 64px 0 84px; overflow: hidden; }
@@ -386,6 +386,8 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .car-nav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 22px; }
 .car-nav button { font: 1.3rem var(--display); width: 46px; height: 46px; border-radius: 50%; border: 3px solid var(--ink); background: var(--shell); cursor: pointer; box-shadow: 3px 3px 0 var(--ink); }
 .car-dots { display: flex; gap: 10px; }
+.car-nav .car-pause { width: 36px; height: 36px; font-size: .8rem; font-family: inherit; font-weight: 700; box-shadow: 2px 2px 0 var(--ink); }
+.home-hero .kicker { font-size: 1.15rem; font-weight: 600; margin: 0 0 .4em; max-width: 30em; }
 .car-dots button { width: 16px; height: 20px; padding: 0; border-radius: var(--egg); box-shadow: none; border: 2px solid var(--ink); background: var(--shell); }
 .car-dots button[aria-current="true"] { background: var(--yolk); }
 @media (max-width: 700px) {
@@ -490,7 +492,10 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .pay-steps b { display: block; font-family: var(--display); font-weight: 400; font-size: 2.2rem; line-height: 1.1; }
 .pay-steps span { font-family: var(--label); text-transform: uppercase; letter-spacing: .1em; font-size: .9rem; }
 .onair { display: flex; align-items: center; gap: 20px; margin-top: 26px; font-size: 1.2rem; }
-.onair img { width: 120px; background: #fff; border: 3px solid var(--ink); border-radius: 14px; padding: 8px; }
+.onair { flex-wrap: wrap; }
+.onair img { width: 160px; background: #fff; border: 3px solid var(--ink); border-radius: 14px; padding: 8px; display: block; }
+.onair .kpca img { width: 200px; padding: 0; background: #111; }
+.onair p { flex: 1 1 260px; }
 .onair p { margin: 0; }
 @media (max-width: 700px) {
   .timeline::before { left: 9px; }
@@ -542,3 +547,12 @@ section.ink .ticks li::before { background: var(--yolk); }
 .poster.final { box-shadow: 0 0 0 3px var(--yolk), 8px 10px 0 3px var(--shell); }
 @media (max-width: 980px) { .posters { grid-template-columns: repeat(5, 62%); overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 14px 20px 6px; } .poster { scroll-snap-align: start; } }
 @media (min-width: 600px) and (max-width: 980px) { .posters { grid-template-columns: repeat(5, 36%); } }
+.checks.nights { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.fan-vote { background: var(--yolk); border: 3px solid var(--ink); border-radius: 18px; box-shadow: 5px 5px 0 var(--ink); padding: 20px 24px; margin: 6px 0 22px; }
+.fan-vote h3 { font-family: var(--display); font-weight: 400; font-size: 1.5rem; margin: 0 0 .3em; }
+.fan-vote p { margin: 0; }
+.benefits td { vertical-align: top; }
+.benefits td:first-child { white-space: nowrap; }
+.benefits td p { margin: 0 0 .4em; font-weight: 700; }
+.benefits ul { margin: 0; padding-left: 1.2em; }
+.benefits li { margin: .2em 0; }

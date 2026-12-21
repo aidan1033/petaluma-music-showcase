@@ -6,8 +6,8 @@ path: get-involved.html
 ---
 <section class="photo-hero" style="--img:url(assets/img/band-stage.jpg)">
   <div class="wrap">
-    <h1>Help put on the Showcase</h1>
-    <p class="lead">We&rsquo;re looking for people who can film and photograph the shows, and for everyone to help spread the word.</p>
+    <h1>Get involved</h1>
+    <p class="lead">Volunteer and help us capture the experience!</p>
   </div>
 </section>
 
@@ -50,18 +50,42 @@ path: get-involved.html
       </fieldset>
       <fieldset class="field">
         <legend>Which nights could you help?</legend>
-        <div class="checks">
-          <label><input type="checkbox" name="nights" value="Mar 8–9 Big Easy"> Mar 8–9, the Big Easy</label>
-          <label><input type="checkbox" name="nights" value="Mar 16–17 Old Caz"> Mar 16–17, Old Caz</label>
-          <label><input type="checkbox" name="nights" value="Mar 26–27 Phoenix"> Mar 26–27, the Phoenix</label>
-          <label><input type="checkbox" name="nights" value="Apr 6–7 Lagunitas"> Apr 6–7, Lagunitas</label>
-          <label><input type="checkbox" name="nights" value="Apr 20 Mystic"> Apr 20, the Mystic</label>
+        <div class="checks nights">
+          <label><input type="checkbox" name="nights" value="Mon Mar 8"> Mon Mar 8</label>
+          <label><input type="checkbox" name="nights" value="Tue Mar 9"> Tue Mar 9</label>
+          <label><input type="checkbox" name="nights" value="Tue Mar 16"> Tue Mar 16</label>
+          <label><input type="checkbox" name="nights" value="Wed Mar 17"> Wed Mar 17</label>
+          <label><input type="checkbox" name="nights" value="Fri Mar 26"> Fri Mar 26</label>
+          <label><input type="checkbox" name="nights" value="Sat Mar 27"> Sat Mar 27</label>
+          <label><input type="checkbox" name="nights" value="Tue Apr 6"> Tue Apr 6</label>
+          <label><input type="checkbox" name="nights" value="Wed Apr 7"> Wed Apr 7</label>
+          <label><input type="checkbox" name="nights" value="Tue Apr 20"> Tue Apr 20</label>
         </div>
       </fieldset>
       <div class="field"><label for="v-exp">Any experience or gear we should know about?</label><span class="hint">Links to your video or photo work are welcome.</span><textarea id="v-exp" name="experience"></textarea></div>
       <div class="field"><label for="v-heard">How did you hear about the Showcase?</label><input id="v-heard" name="heard" type="text"></div>
       <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn-yolk" type="submit">Sign me up</button>
+      <div class="form-status" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section class="shell" id="contact">
+  <div class="wrap split top">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="lead">Have an idea, a question or another way you&rsquo;d like to help? Send us a note and we&rsquo;ll write back by email.</p>
+    </div>
+    <form class="pms-form" data-form="messages" novalidate>
+      <div class="two">
+        <div class="field"><label for="c-name">Name <span class="req">*</span></label><input id="c-name" name="name" type="text" required autocomplete="name"></div>
+        <div class="field"><label for="c-email">Email <span class="req">*</span></label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+      </div>
+      <div class="field"><label for="c-msg">Message <span class="req">*</span></label><textarea id="c-msg" name="message" rows="5" required></textarea></div>
+      <input type="hidden" name="topic" value="Get involved page">
+      <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-ink" type="submit">Send</button>
       <div class="form-status" role="status"></div>
     </form>
   </div>
