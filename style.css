@@ -573,3 +573,14 @@ section.ink .ticks li::before { background: var(--yolk); }
 .sheet img { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 4px 4px 0 var(--ink); background: #fff; }
 .sheet h3 { font-size: 1.3rem; }
 @media (max-width: 700px) { .sheet { grid-template-columns: 1fr 1fr; } .sheet > div { grid-column: 1 / -1; } }
+
+/* Home title on one line */
+.home-hero h1 { max-width: none; white-space: nowrap; font-size: clamp(1.4rem, calc((100vw - 64px) / 15), 4.6rem); margin-bottom: .15em; }
+.home-hero .subhead { font-family: var(--label); text-transform: uppercase; letter-spacing: .12em; font-size: clamp(1rem, 2.2vw, 1.5rem); color: var(--stamp); margin: 0 0 .9em; }
+.pay-note { font-size: .92rem; font-style: italic; margin-top: 14px; }
+.pay-band .pay-note { margin: 18px 0 0; opacity: .9; }
+.home-hero { overflow-x: clip; }
+@media (max-width: 560px) {
+  .home-hero h1 { white-space: normal; font-size: 2.6rem; }
+  .home-hero .subhead { letter-spacing: .06em; font-size: 1.05rem; }
+}
