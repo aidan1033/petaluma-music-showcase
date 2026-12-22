@@ -14,7 +14,7 @@ window.PMS_CONFIG = {
   },
   // Ticket links per show (n1 Big Easy, n2 Old Caz, n3 Phoenix, n4 Lagunitas, n5 Mystic).
   tickets: { n1: "", n2: "", n3: "", n4: "", n5: "" },
-  // Sponsors as they sign on. level: final, semifinal, heat or community.
+  // Sponsors as they sign on. level: presenting, gold, silver or community.
   // Each one fills a cup on the sponsor cartons. { name, level, logo, url }
   sponsors: [],
   // Pages and sections that stay hidden until there's something to show.

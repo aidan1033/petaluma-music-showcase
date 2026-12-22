@@ -566,3 +566,9 @@ section.ink .ticks li::before { background: var(--yolk); }
 .benefits ul { margin: 0; padding-left: 1.2em; }
 .benefits li { margin: .2em 0; }
 .benefits td p.presents { font-family: var(--display); font-weight: 400; font-size: 1.1rem; color: var(--stamp); margin-bottom: .5em; }
+
+/* Sponsorship sheet download */
+.sheet { display: grid; grid-template-columns: 180px 180px 1fr; gap: 20px; align-items: center; margin-top: 36px; }
+.sheet img { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 4px 4px 0 var(--ink); background: #fff; }
+.sheet h3 { font-size: 1.3rem; }
+@media (max-width: 700px) { .sheet { grid-template-columns: 1fr 1fr; } .sheet > div { grid-column: 1 / -1; } }
