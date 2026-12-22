@@ -129,6 +129,7 @@ section.yolk { background: var(--yolk) var(--noise); }
 .tier .tray.n1 { grid-template-columns: var(--c); }
 .tier .tray.n4 { grid-template-columns: repeat(2, var(--c)); }
 .tier .tray.n2 { grid-template-columns: repeat(2, var(--c)); }
+.tier .tray.n3 { grid-template-columns: repeat(3, var(--c)); }
 .tier .tray.n6 { grid-template-columns: repeat(3, var(--c)); }
 .tier .tray.n12 { grid-template-columns: repeat(6, var(--c)); }
 .tier .tray.n12 { --c: 30px; }
